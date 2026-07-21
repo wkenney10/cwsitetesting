@@ -18,7 +18,7 @@ export const ABOUT_CONTENT = {
   heading: "Our Mission",
   subheading: "Expanding Access to Education for All",
   paragraphs: [
-    "Founded in 2015 by CUNY faculty and students, College Way is a program at LaGuardia Community College that opens pathways to higher education for incarcerated individuals. Through a three-credit criminal justice course at Rikers Island, co-taught by CUNY LaGuardia Community College students serving as Justice Fellows, the program fosters mentorship, academic growth, and life planning for post-release success.",
+    "College Way runs in partnership with LaGuardia Community College to open pathways to higher education for incarcerated individuals. Through a three-credit criminal justice course at Rikers Island, co-taught by CUNY LaGuardia Community College students serving as Justice Fellows, the program fosters mentorship, academic growth, and life planning for post-release success.",
     "Our curriculum, developed under Dr. Cory Rowe\u2019s leadership with input from public defenders, artists, and system-impacted students, provides a foundational understanding of procedural law while demystifying the complexities of the criminal court system. This paper-based coursebook model ensures accessibility, even for learners without technology access.",
     "Key partnerships with New York County Defender Services and Queens Public Library have further enriched the program\u2019s approach, ensuring that incarcerated individuals are supported with practical legal insights.",
   ],
