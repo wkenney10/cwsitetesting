@@ -1,5 +1,5 @@
 import { CONTACT_INFO } from "@/lib/constants";
-import { Mail, Globe, HandHeart, Users } from "lucide-react";
+import { Mail, HandHeart, Users } from "lucide-react";
 import SectionWrapper from "./SectionWrapper";
 
 export default function Contact() {
@@ -27,12 +27,6 @@ export default function Contact() {
               </div>
               <span className="font-medium">{CONTACT_INFO.email}</span>
             </a>
-            <div className="flex items-center gap-3 text-purple">
-              <div className="w-10 h-10 bg-purple-50 rounded-lg flex items-center justify-center">
-                <Globe size={20} aria-hidden="true" />
-              </div>
-              <span className="font-medium">{CONTACT_INFO.website}</span>
-            </div>
           </div>
         </div>
 

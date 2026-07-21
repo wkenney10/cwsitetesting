@@ -48,13 +48,12 @@ export default function Footer() {
                   {CONTACT_INFO.email}
                 </a>
               </p>
-              <p>{CONTACT_INFO.website}</p>
             </div>
           </div>
         </div>
 
         <div className="border-t border-white/20 pt-8 text-center text-sm text-white/50">
-          <p>&copy; 2025 College Way. All rights reserved.</p>
+          <p>&copy; 2026 College Way. All rights reserved.</p>
         </div>
       </div>
     </footer>
