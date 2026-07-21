@@ -25,13 +25,12 @@ const config: Config = {
         cream: "#FDF6F0",
       },
       fontFamily: {
-        serif: ["Georgia", "Cambria", "'Times New Roman'", "serif"],
+        serif: ["'Playfair Display'", "Georgia", "Cambria", "serif"],
         sans: [
+          "'Inter'",
           "system-ui",
           "-apple-system",
           "BlinkMacSystemFont",
-          "'Segoe UI'",
-          "Roboto",
           "sans-serif",
         ],
       },

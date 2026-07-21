@@ -10,8 +10,8 @@ export default function Footer() {
           <div>
             <h3 className="font-serif text-2xl font-bold mb-4">College Way</h3>
             <p className="text-white/70 text-sm leading-relaxed">
-              A program at LaGuardia Community College (CUNY) that opens
-              pathways to higher education for incarcerated individuals.
+              Opening pathways to higher education for incarcerated
+              individuals and building a more inclusive future.
             </p>
           </div>
 
@@ -49,17 +49,12 @@ export default function Footer() {
                 </a>
               </p>
               <p>{CONTACT_INFO.website}</p>
-              <p className="mt-4">
-                LaGuardia Community College
-                <br />
-                City University of New York (CUNY)
-              </p>
             </div>
           </div>
         </div>
 
         <div className="border-t border-white/20 pt-8 text-center text-sm text-white/50">
-          <p>&copy; 2025 College Way, LaGuardia Community College (CUNY). All rights reserved.</p>
+          <p>&copy; 2025 College Way. All rights reserved.</p>
         </div>
       </div>
     </footer>
